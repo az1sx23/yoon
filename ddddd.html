@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #bigBox {
+            background-color: cadetblue;
+            width: 500px;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 10px solid chartreuse;
+            border-radius: 30px;
+        }
+        /* display: flex는 정말 중요 */
+        /* 우와 이거 진짜 신기하다 */
+        .smallBox {
+            color: white;
+            background-color: rgb(0, 93, 26);
+            width: 30px;
+            height: 30px;
+            margin: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 5px solid white;
+            border-radius: 30px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="bigBox">
+        <div class="smallBox">1</div>
+        <div class="smallBox">2</div>
+        <div class="smallBox">3</div>
+    </div>
+</body>
+
+</head>
+
+</html>
